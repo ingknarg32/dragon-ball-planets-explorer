@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Planeta - Dragon Ball Universe</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-globe"></i>
+                <h1>Dragon Ball Planets</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="planetas.html" class="nav-link">Planetas</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="planet-detail-section">
+            <div class="container">
+                <div class="back-button">
+                    <a href="planetas.html" class="back-link">
+                        <i class="fas fa-arrow-left"></i>
+                        Volver a Planetas
+                    </a>
+                </div>
+
+                <div class="loading-spinner" id="loadingSpinner">
+                    <div class="spinner"></div>
+                    <p>Cargando información del planeta...</p>
+                </div>
+
+                <div class="planet-detail" id="planetDetail" style="display: none;">
+                    <!-- El contenido del planeta se cargará dinámicamente aquí -->
+                </div>
+
+                <div class="error-message" id="errorMessage" style="display: none;">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <p>Error al cargar la información del planeta.</p>
+                    <button class="retry-button" onclick="loadPlanetDetail()">Reintentar</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Dragon Ball Planets Explorer. Proyecto educativo usando Dragon Ball API.</p>
+        </div>
+    </footer>
+
+    <script src="detalle.js"></script>
+</body>
+</html>

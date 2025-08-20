@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Planets - Explorador de Planetas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-globe"></i>
+                <h1>Dragon Ball Planets</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link active">Inicio</a>
+                <a href="planetas.html" class="nav-link">Planetas</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">Explora el Universo de Dragon Ball</h2>
+                    <p class="hero-description">
+                        Descubre todos los planetas del universo Dragon Ball, desde la Tierra hasta Namek.
+                        Conoce sus historias, habitantes y características únicas.
+                    </p>
+                    <a href="planetas.html" class="cta-button">
+                        <i class="fas fa-rocket"></i>
+                        Explorar Planetas
+                    </a>
+                </div>
+                <div class="hero-image">
+                    <div class="planet-animation">
+                        <div class="planet"></div>
+                        <div class="orbit orbit-1"></div>
+                        <div class="orbit orbit-2"></div>
+                        <div class="orbit orbit-3"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h3 class="section-title">Características del Explorador</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-database"></i>
+                        <h4>API en Tiempo Real</h4>
+                        <p>Datos actualizados directamente desde la API oficial de Dragon Ball</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h4>Diseño Responsivo</h4>
+                        <p>Optimizado para todos los dispositivos y tamaños de pantalla</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-search"></i>
+                        <h4>Información Detallada</h4>
+                        <p>Accede a descripciones completas y personajes de cada planeta</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Dragon Ball Planets Explorer. Proyecto educativo usando Dragon Ball API.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
